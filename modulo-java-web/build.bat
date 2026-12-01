@@ -18,7 +18,7 @@ echo Copiando recursos web...
 xcopy /E /I /Y "%WEBAPP_DIR%\*" "%WEBAPP_BUILD_DIR%\"
 
 echo Compilando clases Java...
-javac -d "%CLASSES_DIR%" -cp "%LIB_DIR%/*" "%SRC_DIR%\co\edu\biblioteca\web\**\*.java"
+javac -d "%CLASSES_DIR%" -cp "%LIB_DIR%/*" "%SRC_DIR%\co\edu\biblioteca\web\modelo\Libro.java" "%SRC_DIR%\co\edu\biblioteca\web\dao\LibroDAO.java" "%SRC_DIR%\co\edu\biblioteca\web\servlet\LibroServlet.java"
 
 if %errorlevel% equ 0 (
     echo.

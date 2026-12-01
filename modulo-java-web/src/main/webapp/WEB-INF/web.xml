@@ -11,6 +11,16 @@
         Implementa Servlets con métodos GET y POST, formularios HTML y JSP.
     </description>
 
+    <servlet>
+        <servlet-name>LibroServlet</servlet-name>
+        <servlet-class>co.edu.biblioteca.web.servlet.LibroServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LibroServlet</servlet-name>
+        <url-pattern>/libros</url-pattern>
+    </servlet-mapping>
+
     <welcome-file-list>
         <welcome-file>index.html</welcome-file>
     </welcome-file-list>
