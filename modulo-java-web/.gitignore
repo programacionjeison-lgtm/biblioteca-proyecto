@@ -1,0 +1,29 @@
+# Archivos compilados Java
+*.class
+
+# Directorios de construcción
+build/
+dist/
+target/
+out/
+bin/
+
+# Empaquetado
+*.war
+*.ear
+
+# Configuración de IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Credenciales
+src/main/webapp/WEB-INF/lib/*.jar
