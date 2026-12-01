@@ -1,0 +1,29 @@
+# Archivos compilados Java
+*.class
+
+# Ejecutable y empaquetado
+*.jar
+*.war
+*.ear
+
+# Directorios de construcción
+build/
+out/
+bin/
+target/
+
+# Configuración de IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Archivos de propiedades con credenciales reales (no versionar)
+src/main/resources/bd.properties
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.log
