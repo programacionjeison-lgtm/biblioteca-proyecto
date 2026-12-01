@@ -1,0 +1,16 @@
+# Dependencias instaladas (no se versionan)
+node_modules/
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+
+# Salidas de compilación
+dist/
+build/
+
+# Archivos del sistema y registros
+.DS_Store
+Thumbs.db
+*.log
