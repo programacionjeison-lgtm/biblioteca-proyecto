@@ -1,0 +1,30 @@
+# Archivos compilados Java
+*.class
+
+# Empaquetado
+*.jar
+*.war
+*.ear
+
+# Directorios de construcción Maven
+target/
+.classpath
+.project
+.settings/
+bin/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Archivos de entorno y secretos
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
